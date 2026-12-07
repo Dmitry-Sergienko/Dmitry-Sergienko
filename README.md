@@ -55,4 +55,4 @@ Love playing and creating games. I have 4+ years of industry experience as a UE 
 
 ## Portfolio
 
-**[Open Portfolio](https://dmitrysergienko.com/#socials)**
+**[Open Portfolio](https://dmitrysergienko.com)**
