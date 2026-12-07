@@ -1,5 +1,5 @@
 <h1 align="center">Dmitry Sergienko</h1>
-<h3 align="center">Game Developer • UE5 Multiplayer • Producer</h3>
+<h3 align="center">Game Developer</h3>
 
 <p align="center">
   <a href="mailto:Dmitry.Sergienko@proton.me">
